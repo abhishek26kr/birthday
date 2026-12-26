@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#000000" />
+  <title>A Little Universe — Birthday Surprise</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="A Little Universe home">
+        <span class="brand-mark"></span>
+        <span>A LITTLE UNIVERSE</span>
+      </a>
+      <span class="topbar-note">A BIRTHDAY EXPERIENCE IN MOTION</span>
+    </header>
+
+    <section class="hero" id="top" aria-label="Animated particle birthday stage">
+      <canvas id="particleCanvas" aria-label="White particles flowing across a black background"></canvas>
+      <div class="stage-topline"><span class="live-dot"></span> MADE OF A THOUSAND LITTLE MOMENTS</div>
+      <div class="stage-bottomline">
+        <span id="stageKicker">A LITTLE SOMETHING FOR SOMEONE SPECIAL</span>
+        <span id="stageCounter">01 / 04</span>
+      </div>
+      <div class="stage-hint" id="stageHint">Your seven photos and birthday song are ready. Press Play surprise.</div>
+    </section>
+
+    <section class="content-grid" aria-label="Personalize your birthday surprise">
+      <div class="intro-copy">
+        <p class="eyebrow">A PERSONAL BIRTHDAY SURPRISE</p>
+        <h1>Some feelings are<br /><em>made of little things.</em></h1>
+        <p class="subcopy">Seven photographs and your song are already waiting. Press play and watch them become light.</p>
+        <div class="palette-note"><span class="palette-swatch"></span> PURE BLACK · SOFT WHITE · NOTHING ELSE</div>
+      </div>
+
+      <div class="editor-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">MAKE IT HERS</p>
+            <h2>Personalize the surprise</h2>
+          </div>
+          <span class="step-tag">01 — DETAILS</span>
+        </div>
+
+        <label class="field-label" for="herName">Her name or nickname</label>
+        <input id="herName" type="text" maxlength="28" placeholder="e.g. Honey" value="Honey" />
+
+        <label class="field-label" for="personalMessage">Your birthday message</label>
+        <textarea id="personalMessage" rows="3" maxlength="180" placeholder="Write something only she would understand...">I hope this year brings you all the little things that make you smile. You deserve a beautiful world.</textarea>
+
+        <div class="upload-grid">
+          <label class="upload-card" for="photoInput">
+            <span class="upload-icon">＋</span>
+            <span class="upload-title">Add more photos (optional)</span>
+            <span class="upload-help" id="photoStatus">7 photos are preloaded — add more if you like</span>
+            <input id="photoInput" type="file" accept="image/*" multiple />
+          </label>
+          <label class="upload-card" for="musicInput">
+            <span class="upload-icon">♫</span>
+            <span class="upload-title">Change background music</span>
+            <span class="upload-help" id="musicStatus">Included: Teri Nazron Ka Dil Pe Hua Hai Asar</span>
+            <input id="musicInput" type="file" accept="audio/*" />
+          </label>
+        </div>
+        <p class="collection-help">Your chosen song starts when you press Play surprise and is included in the recorded video. You can replace it with another audio file above.</p>
+
+        <section class="photo-collection" id="photoCollection" aria-live="polite" hidden>
+          <div class="collection-heading">
+            <span class="field-label">YOUR PHOTO COLLECTION</span>
+            <span class="collection-count" id="photoCount">0 PHOTOS</span>
+          </div>
+          <div class="photo-preview-grid" id="photoPreviewGrid"></div>
+          <p class="collection-help">Seven photos are bundled with this gift. Add up to three more, or remove any photo before playing.</p>
+        </section>
+
+        <div class="action-row">
+          <button class="button button-primary" id="playButton" type="button" disabled><span>▶</span> Play surprise</button>
+          <button class="button button-outline" id="recordButton" type="button" disabled><span>●</span> Record video</button>
+        </div>
+        <button class="text-button" id="flowButton" type="button">↺ Return to flowing particles</button>
+        <p class="record-note" id="recordNote">Recording includes every selected photo. Keep this tab open until the sequence finishes; if it saves as WEBM, use the included converter to make MP4.</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>DESIGNED IN MONOCHROME</span>
+      <span>MADE WITH LOVE, ONE PARTICLE AT A TIME</span>
+    </footer>
+  </main>
+</body>
+</html>
