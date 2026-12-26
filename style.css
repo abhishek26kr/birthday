@@ -56,7 +56,7 @@ textarea { resize:vertical; min-height:83px; line-height:1.6; }
 .button-outline:hover { border-color:#eee; background:#111; }
 .text-button { border:0; background:transparent; color:#929292; font:9px 'Courier New',monospace; padding:16px 0 0; cursor:pointer; }
 .text-button:hover { color:#fff; }
-.record-note { color:#666; font-size:9px; line-height:1.6; margin:12px 0 0; }
+.download-note { color:#666; font-size:9px; line-height:1.6; margin:12px 0 0; }
 .footer { border-top:1px solid var(--line); display:flex; justify-content:space-between; gap:20px; padding:20px 0 28px; font-size:8px; color:#646464; }
 @media (max-width:800px) {
   .app-shell { width:min(100% - 34px,620px); }
@@ -90,3 +90,30 @@ textarea { resize:vertical; min-height:83px; line-height:1.6; }
 .photo-thumb-name { position:absolute; left:0; right:0; bottom:0; padding:16px 5px 5px; color:#fff; background:linear-gradient(transparent,rgba(0,0,0,.88)); font:7px 'Courier New',monospace; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .collection-help { margin:11px 0 0; color:#777; font-size:9px; line-height:1.5; }
 @media (max-width:420px) { .photo-preview-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+
+
+/* Generated video preview shares the existing particle stage. */
+.generated-video {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #000;
+}
+.generated-video[hidden] { display: none; }
+#particleCanvas[hidden] { display: none; }
+.hero { scroll-margin-top: 14px; }
+.button:focus-visible, .text-button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .button { transition: none; }
+}
+
+.stage-topline, .stage-bottomline, .stage-hint { z-index: 2; }
+
+.hero.video-ready .stage-topline,
+.hero.video-ready .stage-bottomline,
+.hero.video-ready .stage-hint { display: none; }

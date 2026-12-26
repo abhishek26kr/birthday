@@ -18,8 +18,9 @@
       <span class="topbar-note">A BIRTHDAY EXPERIENCE IN MOTION</span>
     </header>
 
-    <section class="hero" id="top" aria-label="Animated particle birthday stage">
+    <section class="hero" id="videoPlayer" aria-label="Birthday video player" tabindex="-1">
       <canvas id="particleCanvas" aria-label="White particles flowing across a black background"></canvas>
+      <video id="videoPreview" class="generated-video" controls playsinline preload="metadata" hidden aria-label="Generated birthday surprise video"></video>
       <div class="stage-topline"><span class="live-dot"></span> MADE OF A THOUSAND LITTLE MOMENTS</div>
       <div class="stage-bottomline">
         <span id="stageKicker">A LITTLE SOMETHING FOR SOMEONE SPECIAL</span>
@@ -65,7 +66,7 @@
             <input id="musicInput" type="file" accept="audio/*" />
           </label>
         </div>
-        <p class="collection-help">Your chosen song starts when you press Play surprise and is included in the recorded video. You can replace it with another audio file above.</p>
+        <p class="collection-help">Your chosen song starts when you press Play surprise and is included in the generated video. You can replace it with another audio file above.</p>
 
         <section class="photo-collection" id="photoCollection" aria-live="polite" hidden>
           <div class="collection-heading">
@@ -78,10 +79,10 @@
 
         <div class="action-row">
           <button class="button button-primary" id="playButton" type="button" disabled><span>▶</span> Play surprise</button>
-          <button class="button button-outline" id="recordButton" type="button" disabled><span>●</span> Record video</button>
+          <button class="button button-outline" id="downloadButton" type="button" disabled aria-describedby="downloadNote"><span aria-hidden="true">↓</span> Download Video</button>
         </div>
         <button class="text-button" id="flowButton" type="button">↺ Return to flowing particles</button>
-        <p class="record-note" id="recordNote">Recording includes every selected photo. Keep this tab open until the sequence finishes; if it saves as WEBM, use the included converter to make MP4.</p>
+        <p class="download-note" id="downloadNote" role="status" aria-live="polite">Play the surprise to generate your video. The download button will be enabled when it is ready.</p>
       </div>
     </section>
 

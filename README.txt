@@ -1,4 +1,4 @@
-A LITTLE UNIVERSE — VERSION 8
+A LITTLE UNIVERSE — VERSION 9
 ==============================
 
 A local, romantic black-and-white birthday surprise with:
@@ -8,7 +8,7 @@ A local, romantic black-and-white birthday surprise with:
 - A precise two-second pause after each completed formation
 - Optional extra photo uploads (up to ten photos total)
 - Optional replacement soundtrack
-- Browser video recording with the soundtrack included
+- Automatic video generation during playback, with a preview and download control
 
 RUN IT
 ------
@@ -35,10 +35,11 @@ PERSONALIZE
 
 MAKE THE VIDEO
 --------------
-- Click "Record video" and keep the browser tab open until recording finishes.
-- Chrome/Edge may save MP4 or WEBM depending on browser codec support.
-- If it saves WEBM, use convert_to_mp4.py with FFmpeg installed to convert it.
-- The bundled song is included in the recording.
+- Click "Play surprise". The app generates a downloadable video as the animation plays.
+- When the sequence finishes, a video preview appears in the stage and "Download Video" becomes enabled.
+- The downloaded file keeps the format supplied by the browser (MP4 or WEBM) and is named a-little-universe-birthday-surprise.
+- If the browser produces WEBM and you need MP4, run `py convert_to_mp4.py a-little-universe-birthday-surprise.webm` with FFmpeg installed.
+- The bundled or selected song is included in the generated video when Web Audio capture is supported.
 
 NOTES
 -----

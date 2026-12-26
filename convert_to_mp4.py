@@ -1,4 +1,4 @@
-"""Convert the browser-recorded birthday-surprise.webm into an MP4.
+"""Convert a-little-universe-birthday-surprise.webm into an MP4.
 
 Requirements: FFmpeg installed and available on PATH.
 Usage: python convert_to_mp4.py birthday-surprise.webm
@@ -14,7 +14,7 @@ from pathlib import Path
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Convert a WEBM birthday video into an MP4.")
-    parser.add_argument("input", nargs="?", default="birthday-surprise.webm", help="Input WEBM file")
+    parser.add_argument("input", nargs="?", default="a-little-universe-birthday-surprise.webm", help="Input WEBM file")
     parser.add_argument("-o", "--output", default=None, help="Output MP4 path")
     args = parser.parse_args()
 
